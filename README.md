@@ -17,6 +17,8 @@
   &nbsp;·&nbsp; <b>⭐ 原项目</b> <a href="https://github.com/patch-gg/pixelfx">patch-gg/pixelfx</a>
 </p>
 
+⭐ 觉得有用？点个 Star
+
 # pixelfx · 代码生成的像素游戏特效库
 
 > **244 个像素特效与动画，每一个都是一小段代码。**
